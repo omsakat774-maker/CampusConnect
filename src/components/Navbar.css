@@ -1,0 +1,124 @@
+/* src/components/Navbar.css */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 2rem;
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  margin: 1rem 2rem 0;
+  border-radius: 16px;
+}
+
+.navbar-search {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+  flex: 1;
+  max-width: 650px;
+}
+
+.search-bar {
+  display: flex;
+  align-items: center;
+  background: rgba(0, 0, 0, 0.3);
+  border: 1px solid var(--glass-border);
+  border-radius: 20px;
+  padding: 0.6rem 1.2rem;
+  width: 100%;
+  transition: var(--transition-smooth);
+}
+.search-bar:focus-within {
+  border-color: var(--color-honey);
+  box-shadow: 0 0 15px rgba(255, 183, 3, 0.2);
+}
+.search-icon {
+  color: var(--color-honey);
+  margin-right: 0.75rem;
+}
+.search-bar input {
+  background: transparent;
+  border: none;
+  color: var(--color-text-main);
+  outline: none;
+  width: 100%;
+  font-family: 'Outfit', sans-serif;
+  font-size: 0.95rem;
+}
+.search-bar input::placeholder {
+  color: var(--color-text-muted);
+}
+
+/* Honey Bar */
+.honey-bar-container {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  position: relative;
+}
+.honey-bar {
+  width: 70px;
+  height: 8px;
+  background: linear-gradient(90deg, var(--color-honey-dark), var(--color-honey));
+  border-radius: 4px;
+  position: relative;
+  box-shadow: 0 0 12px rgba(255, 183, 3, 0.4);
+}
+.honey-drip {
+  position: absolute;
+  top: 6px;
+  left: 15px;
+  width: 8px;
+  height: 14px;
+  background: var(--color-honey);
+  border-radius: 0 0 4px 4px;
+  animation: drip 2.5s infinite ease-in-out;
+  box-shadow: 0 4px 6px rgba(255, 183, 3, 0.3);
+}
+.bee {
+  font-size: 1.6rem;
+  animation: bee-fly 4s infinite linear;
+  filter: drop-shadow(0 2px 4px rgba(0,0,0,0.5));
+}
+
+.navbar-actions {
+  display: flex;
+  gap: 1rem;
+}
+.icon-btn {
+  background: transparent;
+  border: none;
+  color: var(--color-text-main);
+  cursor: pointer;
+  padding: 0.5rem;
+  border-radius: 50%;
+  transition: var(--transition-smooth);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.icon-btn:hover {
+  background: rgba(255, 183, 3, 0.15);
+  color: var(--color-honey);
+  transform: translateY(-2px);
+}
+.cart-btn {
+  position: relative;
+}
+.cart-badge {
+  position: absolute;
+  top: -2px;
+  right: -2px;
+  background: var(--color-honey);
+  color: var(--color-bg-deep);
+  font-size: 0.7rem;
+  font-weight: 800;
+  height: 18px;
+  width: 18px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 2px solid var(--color-bg-panel);
+}
